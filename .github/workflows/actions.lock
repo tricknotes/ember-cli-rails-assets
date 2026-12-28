@@ -10,7 +10,7 @@ workflows:
         - 'actions/checkout@v2.7.0'
         - 'actions/setup-node@v2.5.2'
         - 'browser-actions/setup-chrome@latest'
-        - 'ruby/setup-ruby@v1.300.0'
+        - 'ruby/setup-ruby@v1.353.0'
 dependencies:
     'actions/checkout@v2.7.0':
         ref: 'v2.7.0'
@@ -37,8 +37,8 @@ dependencies:
         commit: 'sha1-5fa07d19c267d19e29f4341f10fdf7f516375038'
         owner_id: 9919
         repo_id: 1217640442
-    'ruby/setup-ruby@v1.300.0':
-        ref: 'v1.300.0'
-        commit: 'sha1-e65c17d16e57e481586a6a5a0282698790062f92'
+    'ruby/setup-ruby@v1.353.0':
+        ref: 'v1.353.0'
+        commit: 'sha1-34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b'
         owner_id: 210414
         repo_id: 231208785
