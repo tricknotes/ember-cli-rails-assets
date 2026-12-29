@@ -15,7 +15,8 @@ module Dummy
 
     config.consider_all_requests_local       = true
     config.action_controller.perform_caching = false
-    config.action_dispatch.show_exceptions = false
+    # Rails 7.0 only recognizes `false`; any other value shows error pages.
+    config.action_dispatch.show_exceptions = Rails.gem_version < Gem::Version.new("7.1") ? false : :none
     config.action_controller.allow_forgery_protection = false
 
     config.active_support.test_order = :random
