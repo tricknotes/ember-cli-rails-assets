@@ -1,3 +1,8 @@
+main
+------
+
+* Require Ruby 3.0 or later, and declare it as the gem's `required_ruby_version`
+
 0.9.2
 ------
 

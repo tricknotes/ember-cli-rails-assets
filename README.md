@@ -157,7 +157,7 @@ This project supports:
 
 This project supports:
 
-* Ruby versions `>= 2.1.0`
+* Ruby versions `>= 3.0.0`
 * Rails versions `>=4.1.x`.
 
 ## Contributing

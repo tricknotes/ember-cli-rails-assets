@@ -16,5 +16,7 @@ Gem::Specification.new do |s|
 
   s.files = Dir["{app,lib}/**/*", "MIT-LICENSE", "Rakefile", "README.md"]
 
+  s.required_ruby_version = ">= 3.0.0"
+
   s.add_dependency 'nokogiri'
 end
