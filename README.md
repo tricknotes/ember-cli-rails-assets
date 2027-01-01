@@ -157,8 +157,17 @@ This project supports:
 
 This project supports:
 
-* Ruby versions `>= 2.1.0`
+* Ruby versions `>= 3.0.0`
 * Rails versions `>=4.1.x`.
+
+Ruby 2.x [has been end-of-lifed][ruby-branches], so we recommend upgrading Ruby.
+If you have to stay on Ruby 2.x for now, pin the last release that works there:
+
+```ruby
+gem "ember-cli-rails-assets", "0.9.0"
+```
+
+[ruby-branches]: https://www.ruby-lang.org/en/downloads/branches/
 
 ## Contributing
 

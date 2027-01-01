@@ -1,3 +1,9 @@
+main
+------
+
+* Require Ruby 3.0 or later, and declare it as the gem's `required_ruby_version`.
+  On Ruby 2.x, which is end-of-lifed, upgrade Ruby or pin this gem to 0.9.0: 0.9.1 and 0.9.2 can be installed on Ruby 2.6 and earlier, but fail there when they look up the assets of a classic build
+
 0.9.2
 ------
 
